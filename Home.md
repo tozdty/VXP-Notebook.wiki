@@ -1,1 +1,1 @@
-Welcome to the VIP-Notebook wiki!
+Welcome to the VXP-Notebook wiki!
